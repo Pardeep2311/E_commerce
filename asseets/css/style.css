@@ -1,0 +1,86 @@
+
+        :root {
+            --primary: #3b82f6;
+            --primary-dark: #2563eb;
+            --secondary: #f59e0b;
+            --dark: #1f2937;
+            --light: #f9fafb;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light);
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .product-card {
+            transition: all 0.3s ease;
+        }
+        
+        .tag {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            padding: 0.25rem 0.5rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+            border-radius: 0.25rem;
+        }
+        
+        .tag-bestseller {
+            background-color: #ef4444;
+            color: white;
+        }
+        
+        .tag-new {
+            background-color: #10b981;
+            color: white;
+        }
+        
+        .tag-sale {
+            background-color: #3b82f6;
+            color: white;
+        }
+        
+        .tag-trending {
+            background-color: #8b5cf6;
+            color: white;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, rgba(59,130,246,0.8) 0%, rgba(99,102,241,0.8) 100%);
+            color: white;
+        }
+        
+        .rating-stars {
+            color: #f59e0b;
+        }
+        
+        .discount-badge {
+            background-color: #ef4444;
+            color: white;
+        }
+        
+        .category-card:hover {
+            transform: scale(1.03);
+        }
+        
+        .category-card {
+            transition: all 0.3s ease;
+        }
+        
+        /* Hamburger menu for mobile */
+        @media (max-width: 768px) {
+            .mobile-menu {
+                display: none;
+            }
+            
+            .mobile-menu.active {
+                display: block;
+            }
+        }
+ 
